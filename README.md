@@ -4,7 +4,7 @@
   </a>
 </p>
 
-[Portfolio](https://www.ashmeet.tech/) · [LinkedIn](https://www.linkedin.com/in/ashmeet555/) · [Email](mailto:sandhuashmeet40@gmail.com) · [Open source](#open-source) · [Projects](#selected-builds) · [Tech stack](#tech-stack)
+[Portfolio](https://www.ashmeet.tech/) · [LinkedIn](https://www.linkedin.com/in/ashmeet555/) · [Email](mailto:sandhuashmeet40@gmail.com) · [Open source](#open-source) · [Achievements](#achievements) · [Projects](#selected-builds) · [Tech stack](#tech-stack)
 
 I enjoy building software that takes a messy workflow and makes it easier to use. I like following an idea from the first prototype through to the API, the background jobs, and the screen where someone actually uses it.
 
@@ -35,6 +35,12 @@ The two Concordia fixes landed on `main`. Maintainers closed the PRs manually af
 | <img src="./assets/logos/nvidia.png" width="22" height="22" alt=""> **NVIDIA · garak** | [**PR #2390**](https://github.com/NVIDIA/garak/pull/2390) · Fix rounding for single-tier results |
 
 [All upstream PRs](https://github.com/search?q=author%3AASHMEET555+is%3Apr+is%3Apublic+-user%3AASHMEET555&type=pullrequests) · [Open PRs](https://github.com/search?q=author%3AASHMEET555+is%3Apr+is%3Aopen+is%3Apublic+-user%3AASHMEET555&type=pullrequests) · [Open issues](https://github.com/search?q=author%3AASHMEET555+is%3Aissue+is%3Aopen+is%3Apublic+-user%3AASHMEET555&type=issues)
+
+## Achievements
+
+**HackerRank Orchestrate · December 2026** · **Rank 536 of 4,448** · **70.3/100**
+
+I built a Python agent that recommended how to spend the remaining ad budgets across **30 client campaigns**. It reconstructed performance metrics and A/B comparisons from SQLite records available at each decision date, then inspected ad copy, images, or video when the creative could change the recommendation. A separate evaluator checked the plans for budget and eligibility rules, secondary metric limits, and citations that matched the evidence. [Solution repository](https://github.com/ASHMEET555/hackerrank-orchestrate-december26) · [Agent entry point](https://github.com/ASHMEET555/hackerrank-orchestrate-december26/blob/main/code/main.py)
 
 ## Experience
 
@@ -96,16 +102,19 @@ Built a streaming pipeline that ingests and deduplicates events from **50+ sourc
 
 **ML and retrieval**
 
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn&perline=2" height="32" alt="PyTorch and scikit-learn">
-<img src="https://img.shields.io/badge/Hugging%20Face-1B2534?logo=huggingface" alt="Hugging Face">
-<img src="https://img.shields.io/badge/NumPy-1B2534?logo=numpy" alt="NumPy">
-<img src="https://img.shields.io/badge/pandas-1B2534?logo=pandas" alt="pandas">
-<img src="https://img.shields.io/badge/LangChain-1B2534?logo=langchain" alt="LangChain">
-<img src="https://img.shields.io/badge/LangGraph-1B2534?logo=langgraph" alt="LangGraph">
-<img src="https://img.shields.io/badge/Streamlit-1B2534?logo=streamlit" alt="Streamlit">
-<img src="https://img.shields.io/badge/ClickHouse-1B2534?logo=clickhouse" alt="ClickHouse">
-<img src="https://img.shields.io/badge/Celery-1B2534?logo=celery" alt="Celery">
-<img src="https://img.shields.io/badge/Leaflet-1B2534?logo=leaflet" alt="Leaflet">
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-1B2534?logo=pytorch" alt="PyTorch">
+  <img src="https://img.shields.io/badge/scikit--learn-1B2534?logo=scikitlearn" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Hugging%20Face-1B2534?logo=huggingface" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/NumPy-1B2534?logo=numpy" alt="NumPy">
+  <img src="https://img.shields.io/badge/pandas-1B2534?logo=pandas" alt="pandas">
+  <img src="https://img.shields.io/badge/LangChain-1B2534?logo=langchain" alt="LangChain">
+  <img src="https://img.shields.io/badge/LangGraph-1B2534?logo=langgraph" alt="LangGraph">
+  <img src="https://img.shields.io/badge/Streamlit-1B2534?logo=streamlit" alt="Streamlit">
+  <img src="https://img.shields.io/badge/ClickHouse-1B2534?logo=clickhouse" alt="ClickHouse">
+  <img src="https://img.shields.io/badge/Celery-1B2534?logo=celery" alt="Celery">
+  <img src="https://img.shields.io/badge/Leaflet-1B2534?logo=leaflet" alt="Leaflet">
+</p>
 
 | Area | Tools and practices |
 | :-- | :-- |
