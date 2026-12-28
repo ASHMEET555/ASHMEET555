@@ -84,42 +84,42 @@ def dashboard(results, state, now):
     rows = []
     end = now.date() - timedelta(days=1)
     window = {(end - timedelta(days=offset)).isoformat() for offset in range(14)}
-    totals = {"views": 0, "clones": 0}
     for repo, traffic, _, _ in results:
         counts = []
-        activity = 0
+        uniques = []
         saved = state["daily"][str(repo["id"])]["days"]
         for metric in ("views", "clones"):
             days = [saved[date][metric] for date in window if date in saved and metric in saved[date]]
             total = sum(day["count"] for day in days)
-            totals[metric] += total
-            activity += total
             count = f"{total:,}" if days else "—"
             if days and len(days) != len(window):
                 count += f" ({len(days)}/14 days)"
             snapshot = traffic.get(metric, {})
             snapshot_window = {day["timestamp"][:10] for day in snapshot.get(metric, [])}
-            unique = f"{snapshot['uniques']:,}" if snapshot_window == window else "—"
-            counts.extend((count, unique))
+            unique = snapshot["uniques"] if snapshot_window == window else None
+            uniques.append(-1 if unique is None else unique)
+            counts.extend(("—" if unique is None else f"{unique:,}", count))
         label = f'[{repo["name"]}]({repo["html_url"]})'
-        rows.append((activity, repo["name"].casefold(), f"| {label} | {' | '.join(counts)} |"))
+        rows.append((-uniques[0], -uniques[1], repo["name"].casefold(), f"| {label} | {' | '.join(counts)} |"))
     if not any(window.intersection(repo["days"]) for repo in state["daily"].values()):
         raise RuntimeError("No traffic data is available for this window. The dashboard was preserved.")
 
     lines = [
         "# Repository traffic",
         "",
-        f"**{totals['views']:,} recorded views · {totals['clones']:,} recorded clones** "
-        f"across {len(results)} public repositories, including forks.",
+        f"GitHub traffic for **{len(results)} public repositories**, including forks.",
         "",
         f"Last 14 completed days (UTC), **{min(window)} through {max(window)}**. "
         "Partial totals show how many days GitHub supplied. Unique counts are per repository "
         "and appear only when GitHub reports the same 14-day window.",
         "",
-        "| Repository | Views | Unique visitors | Clones | Unique cloners |",
+        "View totals include repeat visits. Full clones count operations, which can be repeated "
+        "or automated. GitHub does not supply data to separate owner activity or automated traffic.",
+        "",
+        "| Repository | Unique visitors | Page views | Unique cloners | Full clones |",
         "| --- | ---: | ---: | ---: | ---: |",
     ]
-    lines.extend(row for _, _, row in sorted(rows, key=lambda item: (-item[0], item[1])))
+    lines.extend(row for _, _, _, row in sorted(rows))
     lines.extend((
         "",
         "These are repository totals. GitHub doesn't report which accounts viewed or cloned a repository.",
