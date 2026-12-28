@@ -130,3 +130,5 @@ Built a streaming pipeline that ingests and deduplicates events from **50+ sourc
 **Competitive programming** · [Codeforces Specialist (1530)](https://codeforces.com/profile/sandhuashmeet555) · [CodeChef 4★](https://www.codechef.com/users/ashmeet555/) · [LeetCode](https://leetcode.com/u/Ashmeet555/)
 
 <sub>Animations from <a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub">Cool GIFs for GitHub</a>.</sub>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=ASHMEET555&label=Profile%20Views&color=d9480f&style=flat-square)](https://github.com/antonkomarev/github-profile-views-counter#faq)
