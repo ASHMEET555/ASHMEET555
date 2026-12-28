@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 142" role="img" aria-labelledby="title desc">
+  <title id="title">BaraatDispatch</title>
+  <desc id="desc">Train and flight updates feed a capacity-aware planner, which generates vehicle rosters and pickup timelines.</desc>
+  <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+  <rect x="1" y="1" width="878" height="140" rx="17" fill="#101B2B" stroke="#37556A" stroke-width="2"/>
+  <g fill="#15283B" stroke="#557C91">
+    <rect x="23" y="34" width="234" height="75" rx="10"/>
+    <rect x="324" y="34" width="232" height="75" rx="10"/>
+    <rect x="623" y="34" width="234" height="75" rx="10"/>
+  </g>
+  <g fill="none" stroke="#7CD8C4" stroke-width="2" stroke-dasharray="4 5">
+    <path d="M258 71h65m234 0h65"/>
+  </g>
+  <g fill="#D0FFF0">
+    <circle class="motion" r="3.5"><animateMotion path="M258 71h65" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle class="motion" r="3.5"><animateMotion path="M557 71h65" dur="2.5s" begin=".8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g font-family="system-ui, 'Segoe UI', sans-serif" text-anchor="middle">
+    <g font-size="20" fill="#F4FAFF" font-weight="700">
+      <text x="140" y="67">Arrival updates</text>
+      <text x="440" y="67">Dispatch planner</text>
+      <text x="740" y="67">Pickup plan</text>
+    </g>
+    <g font-size="15" fill="#B1D6E3">
+      <text x="140" y="91">Trains and flights</text>
+      <text x="440" y="91">Capacity and timing</text>
+      <text x="740" y="91">Rosters, routes and ETAs</text>
+    </g>
+  </g>
+</svg>
