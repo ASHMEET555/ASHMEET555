@@ -10,6 +10,12 @@ I enjoy building software that takes a messy workflow and makes it easier to use
 
 I’m drawn to **backend systems, applied ML, and developer tools**. The questions I find most interesting are what happens when a job gets interrupted, how to explain a model’s decision, and where a small open-source fix can save the next developer hours.
 
+## Profile views
+
+[![Profile view counter](https://komarev.com/ghpvc/?username=ASHMEET555&label=Profile%20Views&color=d9480f&style=flat-square)](https://github.com/antonkomarev/github-profile-views-counter#faq)
+
+[Public repository views and clones →](./traffic.md)
+
 ## Open source <img src="https://user-images.githubusercontent.com/74038190/216649426-0c2ee152-84d8-4707-85c4-27a378d2f78a.gif" width="42" alt="">
 
 ### Landed upstream
