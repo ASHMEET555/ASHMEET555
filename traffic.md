@@ -1,6 +1,6 @@
 # Repository traffic
 
-GitHub traffic for **59 public repositories**, including forks.
+GitHub traffic for **60 public repositories**, including forks.
 
 Last 14 completed days (UTC), **2026-12-15 through 2026-12-28**. Partial totals show how many days GitHub supplied. Unique counts are per repository and appear only when GitHub reports the same 14-day window.
 
@@ -64,6 +64,7 @@ View totals include repeat visits. Full clones count operations, which can be re
 | [perfect-guess](https://github.com/ASHMEET555/perfect-guess) | 0 | 0 | 1 | 1 |
 | [pytorch-deep-learning](https://github.com/ASHMEET555/pytorch-deep-learning) | 0 | 0 | 1 | 1 |
 | [story-spark-ai](https://github.com/ASHMEET555/story-spark-ai) | 0 | 0 | 1 | 1 |
+| [ChronoInfer](https://github.com/ASHMEET555/ChronoInfer) | — | 0 (13/14 days) | — | 0 (13/14 days) |
 | [claw-code](https://github.com/ASHMEET555/claw-code) | — | 0 | — | 0 |
 | [parameter-golf](https://github.com/ASHMEET555/parameter-golf) | — | 0 (8/14 days) | — | 0 (8/14 days) |
 | [Welcome-to-Open-Source](https://github.com/ASHMEET555/Welcome-to-Open-Source) | — | 0 (10/14 days) | — | 0 (10/14 days) |
