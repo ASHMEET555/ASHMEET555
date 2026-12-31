@@ -8,7 +8,17 @@ View totals include repeat visits. Full clones count operations, which can be re
 
 | Repository | Unique visitors | Page views | Unique cloners | Full clones |
 | --- | ---: | ---: | ---: | ---: |
-| [claw-code](https://github.com/ASHMEET555/claw-code) | 0 | 0 | 0 | 0 |
+| [stockcall](https://github.com/ASHMEET555/stockcall) | 2 | 13 | 30 | 44 |
+| [proofr](https://github.com/ASHMEET555/proofr) | 1 | 1 | 14 | 27 |
+| [trainer](https://github.com/ASHMEET555/trainer) | 1 | 4 | 7 | 9 |
+| [Databuddy](https://github.com/ASHMEET555/Databuddy) | 0 | 0 | 6 | 6 |
+| [servicehive](https://github.com/ASHMEET555/servicehive) | 0 | 0 | 5 | 5 |
+| [garak](https://github.com/ASHMEET555/garak) | 0 | 0 | 4 | 4 |
+| [mlproject](https://github.com/ASHMEET555/mlproject) | 0 | 0 | 4 | 5 |
+| [concordia](https://github.com/ASHMEET555/concordia) | 0 | 0 | 3 | 3 |
+| [govrix-scout](https://github.com/ASHMEET555/govrix-scout) | 0 | 0 | 2 | 3 |
+| [Liger-Kernel](https://github.com/ASHMEET555/Liger-Kernel) | 0 | 0 | 2 | 2 |
+| [story-spark-ai](https://github.com/ASHMEET555/story-spark-ai) | 0 | 0 | 1 | 1 |
 | [3D-CBCT-Tooth-Segmentation](https://github.com/ASHMEET555/3D-CBCT-Tooth-Segmentation) | — | 0 (13/14 days) | — | 9 (13/14 days) |
 | [adb_test](https://github.com/ASHMEET555/adb_test) | — | 5 (13/14 days) | — | 6 (13/14 days) |
 | [AI-dev-assistant](https://github.com/ASHMEET555/AI-dev-assistant) | — | 0 (13/14 days) | — | 1 (13/14 days) |
@@ -23,18 +33,15 @@ View totals include repeat visits. Full clones count operations, which can be re
 | [briqen-ai-backend-architecture](https://github.com/ASHMEET555/briqen-ai-backend-architecture) | — | 0 (13/14 days) | — | 6 (13/14 days) |
 | [ChainAuditAI](https://github.com/ASHMEET555/ChainAuditAI) | — | 0 (13/14 days) | — | 0 (13/14 days) |
 | [ChronoInfer](https://github.com/ASHMEET555/ChronoInfer) | — | 1 (13/14 days) | — | 48 (13/14 days) |
+| [claw-code](https://github.com/ASHMEET555/claw-code) | — | 0 | — | 0 |
 | [CodeGraphContext](https://github.com/ASHMEET555/CodeGraphContext) | — | 2 (13/14 days) | — | 2 (13/14 days) |
 | [Composio](https://github.com/ASHMEET555/Composio) | — | 0 (13/14 days) | — | 5 (13/14 days) |
-| [concordia](https://github.com/ASHMEET555/concordia) | — | 0 (13/14 days) | — | 3 (13/14 days) |
 | [cotiviti-tpo-poc](https://github.com/ASHMEET555/cotiviti-tpo-poc) | — | 0 (13/14 days) | — | 9 (13/14 days) |
-| [Databuddy](https://github.com/ASHMEET555/Databuddy) | — | 0 (13/14 days) | — | 6 (13/14 days) |
 | [dbmsproject](https://github.com/ASHMEET555/dbmsproject) | — | 0 (13/14 days) | — | 1 (13/14 days) |
 | [Dimensionality-Reduction-Visualization-](https://github.com/ASHMEET555/Dimensionality-Reduction-Visualization-) | — | 0 (13/14 days) | — | 1 (13/14 days) |
 | [filament-segmentation-2026](https://github.com/ASHMEET555/filament-segmentation-2026) | — | 0 (13/14 days) | — | 3 (13/14 days) |
 | [FlashPoint](https://github.com/ASHMEET555/FlashPoint) | — | 7 (13/14 days) | — | 29 (13/14 days) |
-| [garak](https://github.com/ASHMEET555/garak) | — | 0 (13/14 days) | — | 4 (13/14 days) |
 | [glance-fashion-retrieval](https://github.com/ASHMEET555/glance-fashion-retrieval) | — | 0 (13/14 days) | — | 2 (13/14 days) |
-| [govrix-scout](https://github.com/ASHMEET555/govrix-scout) | — | 0 (13/14 days) | — | 3 (13/14 days) |
 | [gvisor](https://github.com/ASHMEET555/gvisor) | — | 0 (13/14 days) | — | 5 (13/14 days) |
 | [hackerrank-orchestrate-december26](https://github.com/ASHMEET555/hackerrank-orchestrate-december26) | — | 0 (13/14 days) | — | 17 (13/14 days) |
 | [hackerrank-orchestrate-october26](https://github.com/ASHMEET555/hackerrank-orchestrate-october26) | — | 0 (13/14 days) | — | 8 (13/14 days) |
@@ -42,10 +49,8 @@ View totals include repeat visits. Full clones count operations, which can be re
 | [healthtrack-ai](https://github.com/ASHMEET555/healthtrack-ai) | — | 0 (13/14 days) | — | 11 (13/14 days) |
 | [Jarvis-voice-assitant](https://github.com/ASHMEET555/Jarvis-voice-assitant) | — | 0 (13/14 days) | — | 2 (13/14 days) |
 | [kthena](https://github.com/ASHMEET555/kthena) | — | 3 (13/14 days) | — | 6 (13/14 days) |
-| [Liger-Kernel](https://github.com/ASHMEET555/Liger-Kernel) | — | 0 (13/14 days) | — | 2 (13/14 days) |
 | [MediNodus](https://github.com/ASHMEET555/MediNodus) | — | 2 (13/14 days) | — | 7 (13/14 days) |
 | [Memo](https://github.com/ASHMEET555/Memo) | — | 0 (13/14 days) | — | 6 (13/14 days) |
-| [mlproject](https://github.com/ASHMEET555/mlproject) | — | 0 (13/14 days) | — | 5 (13/14 days) |
 | [Munshot](https://github.com/ASHMEET555/Munshot) | — | 0 (13/14 days) | — | 7 (13/14 days) |
 | [Online-Retail-Analysis](https://github.com/ASHMEET555/Online-Retail-Analysis) | — | 0 (13/14 days) | — | 3 (13/14 days) |
 | [open-source-byash](https://github.com/ASHMEET555/open-source-byash) | — | 0 (13/14 days) | — | 1 (13/14 days) |
@@ -54,16 +59,11 @@ View totals include repeat visits. Full clones count operations, which can be re
 | [Portfolio](https://github.com/ASHMEET555/Portfolio) | — | 1 (13/14 days) | — | 9 (13/14 days) |
 | [powertools-lambda-python](https://github.com/ASHMEET555/powertools-lambda-python) | — | 1 (13/14 days) | — | 3 (13/14 days) |
 | [PragyaPortfolio](https://github.com/ASHMEET555/PragyaPortfolio) | — | 0 (13/14 days) | — | 6 (13/14 days) |
-| [proofr](https://github.com/ASHMEET555/proofr) | — | 1 (13/14 days) | — | 26 (13/14 days) |
 | [pytorch-deep-learning](https://github.com/ASHMEET555/pytorch-deep-learning) | — | 0 (13/14 days) | — | 1 (13/14 days) |
 | [razorpay](https://github.com/ASHMEET555/razorpay) | — | 0 (13/14 days) | — | 5 (13/14 days) |
 | [returnguard](https://github.com/ASHMEET555/returnguard) | — | 16 (13/14 days) | — | 21 (13/14 days) |
-| [servicehive](https://github.com/ASHMEET555/servicehive) | — | 0 (13/14 days) | — | 5 (13/14 days) |
 | [softworkerai-takehome](https://github.com/ASHMEET555/softworkerai-takehome) | — | 0 (13/14 days) | — | 9 (13/14 days) |
-| [stockcall](https://github.com/ASHMEET555/stockcall) | — | 13 (13/14 days) | — | 44 (13/14 days) |
-| [story-spark-ai](https://github.com/ASHMEET555/story-spark-ai) | — | 0 (13/14 days) | — | 1 (13/14 days) |
 | [traceroot](https://github.com/ASHMEET555/traceroot) | — | 1 (13/14 days) | — | 108 (13/14 days) |
-| [trainer](https://github.com/ASHMEET555/trainer) | — | 4 (13/14 days) | — | 9 (13/14 days) |
 | [Transformer](https://github.com/ASHMEET555/Transformer) | — | 0 (13/14 days) | — | 8 (13/14 days) |
 | [twiggy-genie](https://github.com/ASHMEET555/twiggy-genie) | — | 8 (13/14 days) | — | 195 (13/14 days) |
 | [Vani-STU](https://github.com/ASHMEET555/Vani-STU) | — | 22 (13/14 days) | — | 52 (13/14 days) |
